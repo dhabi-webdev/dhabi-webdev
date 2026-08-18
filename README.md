@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm D Dhabi 👋
 
-<!--
-**dhabi-webdev/dhabi-webdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Web Developer | JavaScript | HTML | CSS | Python
 
-Here are some ideas to get you started:
+I'm learning web development and building practical projects focused on
+JavaScript, APIs, debugging, and frontend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- DOM
+- REST APIs
+- Fetch API
+- Async/Await
+- Git & GitHub
+
+## 🚀 Projects
+
+### GitHub User Finder
+A JavaScript project that uses the GitHub API to search for users and display their profile information.
+
+### JavaScript Debugging Practice
+A collection of JavaScript debugging exercises covering variables, conditions, arrays, objects, functions, APIs, and error handling.
+
+## 🎯 Currently Learning
+
+- JavaScript
+- Frontend Development
+- React
+- Python
+- Debugging
+- Git & GitHub
+
+## 💼 Open to Opportunities
+
+I'm interested in junior web development, JavaScript, frontend, and debugging opportunities.
+
+📍 Oman | Open to UAE Opportunities
