@@ -1,4 +1,4 @@
-# Hi, I'm D Dhabi 👋
+# Hi, I'm  Dhabi 👋
 
 ### Junior Web Developer | JavaScript | HTML | CSS | Python
 
